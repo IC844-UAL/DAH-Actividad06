@@ -11,6 +11,12 @@ Mobile app built with Ionic + Angular (standalone) + Capacitor.
 
 ## Project Setup Steps
 
+0. Create the project (original command used):
+
+```bash
+ionic start nativeOpsApp blank --type angular --capacitor
+```
+
 1. Install dependencies:
 
 ```bash
