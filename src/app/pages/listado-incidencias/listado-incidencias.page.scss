@@ -1,0 +1,127 @@
+:host {
+  display: block;
+}
+
+ion-content {
+  --background: linear-gradient(180deg, #eef3ff 0%, #f7f9ff 100%);
+}
+
+.modern-header {
+  box-shadow: 0 6px 16px rgba(35, 62, 145, 0.16);
+}
+
+.page-toolbar {
+  --min-height: 64px;
+  --padding-start: 6px;
+  --padding-end: 8px;
+  --background: linear-gradient(155deg, #1f57ff 0%, #4e82ff 55%, #709cff 100%);
+  --color: #fff;
+  --border-width: 0;
+}
+
+ion-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+ion-back-button {
+  --color: #fff;
+  --background: rgba(255, 255, 255, 0.2);
+  --border-radius: 12px;
+  --padding-start: 8px;
+  --padding-end: 8px;
+}
+
+.card-list {
+  display: grid;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.incidencia-card {
+  margin: 0;
+  border-radius: 16px;
+  border: 1px solid #d8e2ff;
+  box-shadow: 0 8px 18px rgba(33, 62, 150, 0.1);
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcff 100%);
+}
+
+.card-content {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.card-image {
+  width: 58px !important;
+  max-width: 58px !important;
+  min-width: 58px;
+  height: 58px !important;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #d2deff;
+  box-shadow: 0 4px 10px rgba(70, 104, 201, 0.16);
+  flex-shrink: 0;
+}
+
+.card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-body h2 {
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: #263a69;
+  font-size: 0.98rem;
+  line-height: 1.2;
+}
+
+.meta-line {
+  margin: 0;
+  color: #65779f;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.meta-line + .meta-line {
+  margin-top: 4px;
+}
+
+.meta-line ion-icon {
+  font-size: 0.85rem;
+  color: #7890d8;
+}
+
+.arrow-icon {
+  font-size: 1rem;
+  color: #b9c7ed;
+  flex-shrink: 0;
+}
+
+.empty-state {
+  margin-top: 26px;
+  background: linear-gradient(180deg, #ffffff 0%, #f9fbff 100%);
+  border-radius: 18px;
+  border: 1px solid #dbe4ff;
+  padding: 24px 16px;
+  text-align: center;
+  color: #5d6b86;
+  box-shadow: 0 10px 22px rgba(40, 66, 140, 0.1);
+}
+
+.empty-state .title {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #33415c;
+}
+
+.empty-state .subtitle {
+  margin: 0;
+}

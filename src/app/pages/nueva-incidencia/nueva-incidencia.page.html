@@ -1,0 +1,41 @@
+<ion-header class="modern-header">
+  <ion-toolbar class="page-toolbar">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Alta de Incidencia</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div *ngIf="!nuevaIncidencia" class="placeholder-container">
+    <ion-icon name="image-outline"></ion-icon>
+    <h2>Sin captura</h2>
+    <p>Todavia no ha sido obtenida ninguna foto.</p>
+  </div>
+
+  <div *ngIf="nuevaIncidencia">
+    <ion-card class="preview-card">
+      <img [src]="nuevaIncidencia.foto" alt="Evidencia de la incidencia" class="preview-image" />
+      <ion-card-header>
+        <ion-card-title>Detalles geograficos</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <div class="coords-row">
+          <ion-chip class="meta-chip" outline>
+            <ion-label>Lat {{ nuevaIncidencia.latitud | number:'1.4-6' }}</ion-label>
+          </ion-chip>
+          <ion-chip class="meta-chip" outline>
+            <ion-label>Lon {{ nuevaIncidencia.longitud | number:'1.4-6' }}</ion-label>
+          </ion-chip>
+        </div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+  <div class="capture-action">
+    <ion-button class="capture-circle-btn" shape="round" color="primary" (click)="registrarIncidencia()">
+      <ion-icon name="camera"></ion-icon>
+    </ion-button>
+  </div>
+</ion-content>

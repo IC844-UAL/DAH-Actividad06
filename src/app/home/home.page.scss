@@ -1,0 +1,77 @@
+:host {
+  display: block;
+}
+
+ion-content {
+  --background: linear-gradient(180deg, #eef3ff 0%, #f8f9ff 100%);
+  --padding-bottom: 120px;
+}
+
+.modern-header {
+  box-shadow: 0 6px 16px rgba(35, 62, 145, 0.16);
+}
+
+.page-toolbar {
+  --min-height: 64px;
+  --padding-start: 8px;
+  --padding-end: 8px;
+  --background: linear-gradient(155deg, #1f57ff 0%, #4e82ff 55%, #709cff 100%);
+  --color: #fff;
+  --border-width: 0;
+}
+
+ion-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.welcome-card {
+  background: linear-gradient(160deg, #ffffff 0%, #f8faff 100%);
+  color: #263a69;
+  border-radius: 18px;
+  border: 1px solid #d8e2ff;
+  padding: 20px 16px;
+  margin: 8px 0 16px;
+  box-shadow: 0 10px 22px rgba(40, 66, 140, 0.1);
+}
+
+.welcome-card h1 {
+  margin: 0 0 8px;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.welcome-card p {
+  margin: 0;
+  line-height: 1.45;
+  color: #61739b;
+}
+
+.actions {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: calc(env(safe-area-inset-bottom) + 14px);
+  display: grid;
+  gap: 10px;
+  z-index: 30;
+}
+
+.action-btn {
+  --border-radius: 16px;
+  min-height: 50px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.primary-btn {
+  --background: linear-gradient(145deg, #2f61ff 0%, #5a88ff 100%);
+  --box-shadow: 0 10px 18px rgba(47, 97, 255, 0.3);
+}
+
+.secondary-btn {
+  --color: #2f61ff;
+  --border-color: #9eb9ff;
+  --background: #fff;
+}
