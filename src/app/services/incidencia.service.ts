@@ -13,6 +13,8 @@ export class IncidenciaService {
   constructor() {}
 
   async capturarIncidencia(): Promise<Incidencia> {
+    await this.ensurePermissions();
+
     const image = await Camera.getPhoto({
       quality: 70,
       allowEditing: false,
@@ -32,6 +34,28 @@ export class IncidenciaService {
     };
 
     return nueva;
+  }
+
+  private async ensurePermissions(): Promise<void> {
+    const cameraPerms = await Camera.checkPermissions();
+    if (cameraPerms.camera !== 'granted') {
+      const requestedCameraPerms = await Camera.requestPermissions({ permissions: ['camera'] });
+      if (requestedCameraPerms.camera !== 'granted') {
+        throw new Error('Se requiere permiso de camara para registrar una incidencia.');
+      }
+    }
+
+    const geoPerms = await Geolocation.checkPermissions();
+    const hasGeoPermission = geoPerms.location === 'granted' || geoPerms.coarseLocation === 'granted';
+    if (!hasGeoPermission) {
+      const requestedGeoPerms = await Geolocation.requestPermissions();
+      const hasRequestedGeoPermission =
+        requestedGeoPerms.location === 'granted' || requestedGeoPerms.coarseLocation === 'granted';
+
+      if (!hasRequestedGeoPermission) {
+        throw new Error('Se requiere permiso de ubicacion para guardar la incidencia.');
+      }
+    }
   }
 
   async guardarIncidencia(incidencia: Incidencia) {

@@ -61,10 +61,20 @@ ion-back-button {
 }
 
 .preview-card {
+  --background: #ffffff;
+  color: #263a69;
   border-radius: 18px;
   overflow: hidden;
   border: 1px solid #d8e2ff;
   box-shadow: 0 10px 22px rgba(40, 66, 140, 0.12);
+}
+
+.preview-card ion-card-title {
+  color: #263a69;
+}
+
+.preview-card ion-card-content {
+  color: #61739b;
 }
 
 .preview-image {
@@ -105,9 +115,11 @@ ion-back-button {
   height: 62px;
   margin: 0;
   --background: linear-gradient(145deg, #2f61ff 0%, #5a88ff 100%);
+  --color: #ffffff;
   filter: drop-shadow(0 10px 18px rgba(47, 97, 255, 0.34));
 }
 
 .capture-circle-btn ion-icon {
   font-size: 1.35rem;
+  color: #ffffff;
 }
